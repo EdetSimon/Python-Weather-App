@@ -1,0 +1,9 @@
+[
+    "Dubai",
+    "Bergen",
+    "Quito",
+    "Quibd\u00f3",
+    "Buenaventura",
+    "Paraguay",
+    "Norway"
+]
